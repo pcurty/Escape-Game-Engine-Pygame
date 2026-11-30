@@ -4,7 +4,7 @@ Moteur logique et interface graphique développés en Python pour simuler les in
 
 Ce projet a été conçu pour valider une architecture logicielle Orientée Objet (POO) avant son intégration dans des systèmes embarqués physiques (microcontrôleurs, capteurs). 
 
-## 🛠️ Architecture Technique
+## Architecture Technique
 
 Le code est structuré autour de plusieurs classes distinctes pour séparer la logique métier de l'interface :
 *   `joueur.py` : Gestion de l'inventaire et des interactions.
@@ -14,7 +14,7 @@ Le code est structuré autour de plusieurs classes distinctes pour séparer la l
 
 La conception permet la création de puzzles complexes (combinaison d'objets, codes d'accès, conditions préalables) détaillés dans le fichier `Solution.txt`.
 
-## 🎮 Tester le projet (Version Compilée)
+## Tester le projet (Version Compilée)
 
 Une version exécutable (.exe) autonome est disponible pour tester la logique du jeu sans avoir besoin d'installer Python.
 
